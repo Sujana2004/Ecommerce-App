@@ -1,13 +1,31 @@
+<h1>My E-commerce App</h1>
 <h2>Login</h2>
-    <form (ngSubmit)="login()">
-      <input [(ngModel)]="email" name="email" placeholder="Email">
-      <input [(ngModel)]="password" name="password" type="password" placeholder="Password">
-      <button type="submit">Login</button>
-    </form>
+    <!-- Login Section -->
+    <div *ngIf="showLogin">
+      <h2>Login</h2>
+      <form (ngSubmit)="login()">
+        <input [(ngModel)]="email" name="email" placeholder="Email">
+        <input [(ngModel)]="password" name="password" type="password" placeholder="Password">
+        <button type="submit">Login</button>
+      </form>
 
-    <h2>Signup</h2>
-    <form (ngSubmit)="signup()">
-      <input [(ngModel)]="signupEmail" name="signupEmail" placeholder="Email">
-      <input [(ngModel)]="signupPassword" name="signupPassword" type="password" placeholder="Password">
-      <button type="submit">Signup</button>
-    </form>
+      <p>
+        Don’t have an account?
+        <a href="#" (click)="toggleForm($event)">Signup</a>
+      </p>
+    </div>
+
+    <!-- Signup Section -->
+    <div *ngIf="!showLogin">
+      <h2>Signup</h2>
+      <form (ngSubmit)="signup()">
+        <input [(ngModel)]="signupEmail" name="signupEmail" placeholder="Email">
+        <input [(ngModel)]="signupPassword" name="signupPassword" type="password" placeholder="Password">
+        <button type="submit">Signup</button>
+      </form>
+
+      <p>
+        Already have an account?
+        <a href="#" (click)="toggleForm($event)">Login</a>
+      </p>
+    </div>

@@ -14,6 +14,12 @@ export class LoginComponent {
 
   constructor(private auth: AuthService, private router: Router) {}
 
+  showLogin = true;
+  toggleForm(event: Event) {
+    event.preventDefault(); // avoid page reload
+    this.showLogin = !this.showLogin;
+  }
+
   login() {
     this.auth.login(this.email, this.password).subscribe(() => this.router.navigate(['/items']));
   }
