@@ -1,0 +1,13 @@
+<h2>Login</h2>
+    <form (ngSubmit)="login()">
+      <input [(ngModel)]="email" name="email" placeholder="Email">
+      <input [(ngModel)]="password" name="password" type="password" placeholder="Password">
+      <button type="submit">Login</button>
+    </form>
+
+    <h2>Signup</h2>
+    <form (ngSubmit)="signup()">
+      <input [(ngModel)]="signupEmail" name="signupEmail" placeholder="Email">
+      <input [(ngModel)]="signupPassword" name="signupPassword" type="password" placeholder="Password">
+      <button type="submit">Signup</button>
+    </form>

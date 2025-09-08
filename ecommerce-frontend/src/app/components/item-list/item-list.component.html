@@ -1,0 +1,13 @@
+<h2>Items</h2>
+    <label>Max Price: <input type="number" [(ngModel)]="price"></label>
+    <label>Category: <input [(ngModel)]="category"></label>
+    <button (click)="load()">Filter</button>
+
+    <ul>
+      <li *ngFor="let item of items">
+        {{item.name}} - ${{item.price}}
+        <button (click)="addToCart(item._id)">Add to Cart</button>
+      </li>
+    </ul>
+
+    <button (click)="goToCart()">Go to Cart</button>

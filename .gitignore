@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+build/
+.env
+
+# Angular
+/.angular/cache/
+/.angular/cache
+/.angular
+/src/environments/environment.*.ts
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

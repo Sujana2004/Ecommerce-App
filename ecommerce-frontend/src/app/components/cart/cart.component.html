@@ -1,0 +1,7 @@
+<h2>Your Cart</h2>
+    <ul>
+      <li *ngFor="let ci of cart?.items">
+        {{ci.itemId.name}} - ${{ci.itemId.price}} x {{ci.quantity}}
+        <button (click)="remove(ci.itemId._id)">Remove</button>
+      </li>
+    </ul>
